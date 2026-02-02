@@ -1,0 +1,92 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: rgb(169, 21, 0);
+}
+
+ul li {
+  float: right;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+}
+
+ul li a:hover {
+  background-color: rgb(24, 86, 125);
+}
+
+.saira-condensed-bold-white {
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 130px;
+  color: rgb(255, 255, 255);
+}
+
+.header {
+  background-image: url(/img/steam.webp);
+  background-position: left,top;
+  background-repeat: no-repeat;
+  background-color: rgb(24, 86, 125);
+  height: 400px;
+}
+
+.saira-condensed-bold-red {
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 130px;
+  color: rgb(169, 21, 0);
+}
+
+.content {
+  background-image: url(/img/First\ Steam.jpg);
+  background-position: right;
+  background-repeat: no-repeat;
+  background-color: rgb(24, 86, 125);
+  padding: 100px;
+  height: 800px;
+  background-size: 75%, 25%;
+}
+
+.caption {
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 90px;
+  color: rgb(255,255,255);
+}
+
+.paragraph {
+  font-family: "Inter", sans-serif;
+  font-weight: bold;
+  color: rgb(255,255,255);
+  font-style: normal;
+}
+
+.footer {
+  background-image: url(/img/Diesel.jpg);
+  padding: 100px;
+  height: 700px;
+  background-repeat: no-repeat;
+  background-color: #1e1e1e;
+  background-position: right;
+}
+
+.contenttwo {
+  background-image: url(/img/EMC.jpg);
+  background-position: left;
+  background-repeat: no-repeat;
+  background-color: rgb(24, 86, 125);
+  padding: 100px;
+  height: 800px;
+}
+

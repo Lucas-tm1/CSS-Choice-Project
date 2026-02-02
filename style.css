@@ -1,0 +1,106 @@
+.saira-condensed-bold-white {
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 130px;
+  color: rgb(255, 255, 255);
+}
+
+.saira-condensed-bold-red {
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 130px;
+  color: rgb(169, 21, 0);
+}
+
+.header {
+  background-image: url(/img/Acs-64.jpg);
+  background-position: right,top;
+  background-repeat: no-repeat;
+  background-color: rgb(24, 86, 125);
+  height: 400px;
+}
+
+.content {
+  background-image: url(/img/Controls.jpg);
+  background-size: 600px;
+  background-position: left;
+  background-repeat: no-repeat;
+  background-color: #1E1E1E;
+  padding: 100px;
+  height: 800px;
+columns: 2;
+}
+
+.caption {
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 90px;
+  color: rgb(24, 86, 125);
+}
+
+.paragraph {
+  font-family: "Inter", sans-serif;
+  font-weight: bold;
+  color: rgb(255,255,255);
+  font-style: normal;
+}
+
+.footer {
+  background-image: url(/img/Liberty.jpg);
+  padding: 100px;
+  height: 800px;
+  background-repeat: no-repeat;
+  background-color: rgb(24, 86, 125);
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: rgb(24, 86, 125);
+}
+
+ul li {
+  float: right;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+}
+
+ul li a:hover {
+  background-color: rgb(169, 21, 0);
+}
+
+.one {
+  float: right;
+}
+
+.dropdown {
+  position: relative;
+  color: white;
+  font-family: "Inter", sans-serif;
+  font-weight: bold;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #1E1E1E;
+  min-width: 130px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}

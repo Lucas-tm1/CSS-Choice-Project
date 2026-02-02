@@ -1,0 +1,310 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: rgb(24, 86, 125);
+}
+
+ul li {
+  float: right;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+}
+
+ul li a:hover {
+  background-color: rgb(169, 21, 0)
+}
+
+.saira-condensed-bold-white {
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 130px;
+  color: rgb(255, 255, 255);
+}
+
+.header {
+  background-image: url(/img/SNCF.jpg);
+  background-position: right,top;
+  background-repeat: no-repeat;
+  background-color: rgb(24, 86, 125);
+  height: 500px;
+}
+
+.saira-condensed-bold-red {
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 130px;
+  color: rgb(169, 21, 0);
+}
+
+.content {
+  background-color: #1e1e1e;
+  padding: 100px;
+  height: 800px;
+  background-size: 75%, 25%;
+}
+
+.hood {
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 90px;
+  color: rgb(255,255,255);
+}
+
+.paragraph {
+  font-family: "Inter", sans-serif;
+  font-weight: bold;
+  color: rgb(255,255,255);
+  font-style: normal;
+}
+
+.footer {
+  background-image: url(/img/JAPANMaglev.jpg);
+  padding: 100px;
+  height: 700px;
+  background-repeat: no-repeat;
+  background-color: rgb(24, 86, 125);
+  background-position: right;
+}
+
+.contenttwo {
+  background-color: #1e1e1e;
+  padding: 100px;
+  height: 800px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  padding: 0 15px;
+}
+
+.gallery-item {
+  position: relative;
+  width: calc(25% - 20px);
+  height: auto;
+  margin: 10px;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.1);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.5s ease;
+}
+
+.modal-content {
+  position: relative;
+  width: 90%;
+  height: auto;
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 5px;
+  overflow: hidden;
+  animation: zoomIn 0.5s;
+}
+
+@keyframes zoomIn {
+  from {transform: scale(0.6);}
+  to {transform: scale(1);}
+}
+
+.modal.show {
+  display: flex;
+  opacity: 1;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  color: #ffffff;
+  font-size: 35px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.caption {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+  color: #ffffff;
+  font-size: 24px;
+}
+
+@media screen and (max-width: 768px) {
+  .gallery-item {
+     width: calc(50% - 20px);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .gallery-item  {
+    width: calc(100% - 20px);
+  }
+}
+
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+div.gallery-item {
+  margin: 5px;
+  border: 1px solid #ccc;
+  width: 180px;
+}
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+  color: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container{
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(75, 179, 219);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container2{
+  width: 760px;
+  height: 90px;
+  position: absolute;
+  top: 2470px;
+  z-index: 8;
+  animation: trainmove 6s infinite linear;
+}
+
+@keyframes trainmove {
+  50% 
+  {
+    transform: translate(-1300px);
+  }
+  50.00001% 
+  {
+    transform: translate(1300px);
+  }
+
+}
+
+.train{
+  width: 760px;
+  height: 70px;
+  background-color: white;
+  border-left: 60px solid rgba(255, 30, 30, 0.93);
+  border-radius: 50%;
+  border-top-left-radius: 700px;
+  border-top-right-radius: 200px;
+  display: grid;
+  grid-template-columns: repeat(12,auto);
+  border-bottom: 15px solid rgb(229, 226, 31);
+  position: absolute;
+  z-index: 4;
+}
+
+.mainwindow {
+  width: 10px;
+  height: 12px;
+  background-color: rgb(51, 51, 51);
+  margin-top: 20px;
+  margin-left: -20px;
+}
+
+.window {
+  width: 40px;
+  height: 30px;
+  border: 5px double black;
+  background-color: grey;
+  margin-top: 10px;
+  margin-left: 15px;
+}
+
+.trainFoot {
+  width: 760px;
+  height: 30px;
+  display: grid;
+  grid-template-columns: repeat(35, auto);
+  margin-left: 30px;
+  margin-top: 64px;
+  z-index: 3;
+  position: absolute;
+}
+
+.wheels {
+  width: 20px;
+  height: 20px;
+  border: 5px inset black;
+  margin-left: 5px;
+  border-radius: 50%;
+  z-index: 4;
+}
+
+.track {
+  width: 100vw;
+  height: 40px;
+  background-color: rgb(128, 31, 31);
+  border: 10px solid black;
+  border-left: transparent;
+  border-right: transparent;
+  transform: rotateX(65deg);
+  margin-top: -96px;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(35, auto);
+}
+
+.trackrods {
+  width: 4px;
+  height: 20px;
+  background-color: black;
+  margin-left: 10px;
+  transform: rotateX(35deg);
+}
